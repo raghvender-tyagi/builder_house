@@ -1,71 +1,68 @@
-# builder-town README
+# BuilderTown
 
-This is the README for your extension "builder-town". After writing up a brief description, we recommend including the following sections.
+BuilderTown is a VS Code extension that turns local Claude Code hook activity into a small animated 2D village. The main agent works at the town hall; subagents receive plots and task sites.
 
-## Features
+## Setup
 
-Describe specific features of your extension including screenshots of your extension in action. Image paths are relative to this README file.
+1. Install [Node.js](https://nodejs.org/) and ensure `node` is available on `PATH`.
+2. Open the Claude Code project as a VS Code workspace folder.
+3. Run **BuilderTown: Open Village**.
+4. Use **BuilderTown: Install Claude Code Hooks** and confirm.
+5. Start or resume Claude Code in the workspace.
 
-For example if there is an image subfolder under your extension project workspace:
+All hooks are observational. They do not approve, deny, or modify Claude actions.
 
-\!\[feature X\]\(images/feature-x.png\)
+## Commands
 
-> Tip: Many popular extensions utilize animations. This is an excellent way to show off your extension! We recommend short, focused animations that are easy to follow.
+- **BuilderTown: Open Village** — open or restore the editor-tab village.
+- **BuilderTown: Install Claude Code Hooks** — add BuilderTown entries to `.claude/settings.local.json`.
+- **BuilderTown: Remove Claude Code Hooks** — remove only BuilderTown entries.
+- **BuilderTown: Replay Mock Claude Activity** — replay the sanitized fixture sequence for a demo.
 
-## Requirements
+## What data is read
 
-If you have any requirements or dependencies, add a section describing those and how to install and configure them.
+BuilderTown reads Claude Code hook JSON and forwards only:
 
-## Extension Settings
+- `hook_event_name`
+- `session_id`
+- `agent_id`
+- `agent_type`
+- `tool_name`
+- `tool_use_id`
+- task ID and title
+- a file basename, task description, or tool description limited to 80 characters
+- a test-command boolean
 
-Include if your extension adds any VS Code settings through the `contributes.configuration` extension point.
+The forwarder does not copy prompts, file contents, command output, or full tool responses. Events are sent only to `127.0.0.1` and are held in memory by the extension.
 
-For example:
+## Uninstall
 
-This extension contributes the following settings:
+1. Run **BuilderTown: Remove Claude Code Hooks**.
+2. Uninstall the extension from VS Code Extensions.
+3. Optionally remove `~/.buildertown/`.
 
-* `myExtension.enable`: Enable/disable this extension.
-* `myExtension.thing`: Set to `blah` to do something.
+Removing BuilderTown preserves unrelated Claude Code hooks and settings.
 
-## Known Issues
+## Development
 
-Calling out known issues can help limit users opening duplicate issues against your extension.
+```powershell
+npm install
+npm run compile
+npm test
+```
 
-## Release Notes
+Package a `.vsix` with:
 
-Users appreciate release notes as you update your extension.
+```powershell
+npm run package:vsix
+```
 
-### 1.0.0
+The VS Code test host is used for extension tests. A mock replay command is available without an active Claude session.
 
-Initial release of ...
+## Supported scope
 
-### 1.0.1
+Version 1 supports local VS Code workspaces and Claude Code command hooks. Remote/WSL/container setups, cloud sessions, persistent history, and session controls are not implemented.
 
-Fixed issue #.
+## Assets
 
-### 1.1.0
-
-Added features X, Y, and Z.
-
----
-
-## Following extension guidelines
-
-Ensure that you've read through the extensions guidelines and follow the best practices for creating your extension.
-
-* [Extension Guidelines](https://code.visualstudio.com/api/references/extension-guidelines)
-
-## Working with Markdown
-
-You can author your README using Visual Studio Code. Here are some useful editor keyboard shortcuts:
-
-* Split the editor (`Cmd+\` on macOS or `Ctrl+\` on Windows and Linux).
-* Toggle preview (`Shift+Cmd+V` on macOS or `Shift+Ctrl+V` on Windows and Linux).
-* Press `Ctrl+Space` (Windows, Linux, macOS) to see a list of Markdown snippets.
-
-## For more information
-
-* [Visual Studio Code's Markdown Support](http://code.visualstudio.com/docs/languages/markdown)
-* [Markdown Syntax Reference](https://help.github.com/articles/markdown-basics/)
-
-**Enjoy!**
+The village is drawn with original Phaser 2D shapes. It uses no external art packs or copyrighted game assets. Phaser 3 is MIT-licensed.

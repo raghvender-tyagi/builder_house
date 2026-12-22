@@ -6,4 +6,8 @@ Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how 
 
 ## [Unreleased]
 
-- Initial release
+- Milestone 1: extension scaffold and real Claude Code fixtures.
+- Milestone 2: authenticated local event server and idempotent hook installer.
+- Milestone 3: pure village state reducer and fixture replay tests.
+- Milestone 4: Phaser editor-tab village UI and mock replay.
+- Milestone 5: setup documentation and VSIX packaging.
