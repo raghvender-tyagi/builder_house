@@ -7,7 +7,8 @@ import { spawn } from 'node:child_process';
 
 import * as vscode from 'vscode';
 import { installHooks, removeHooks } from '../installHooks';
-import { startEventServer, type HookEvent } from '../server';
+import { startEventServer } from '../server';
+import type { HookEvent } from '../state/types';
 
 const extensionPath = path.resolve(__dirname, '..', '..');
 

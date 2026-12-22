@@ -3,19 +3,7 @@ import * as fs from 'node:fs/promises';
 import * as http from 'node:http';
 import * as os from 'node:os';
 import * as path from 'node:path';
-
-export interface HookEvent {
-	hook_event_name: string;
-	session_id?: string;
-	agent_id?: string;
-	agent_type?: string;
-	tool_name?: string;
-	tool_use_id?: string;
-	task_id?: string;
-	task_subject?: string;
-	label?: string;
-	is_test?: boolean;
-}
+import type { HookEvent } from './state/types';
 
 interface ServerDiscovery {
 	port: number;

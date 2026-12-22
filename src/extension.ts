@@ -1,6 +1,7 @@
 import * as vscode from 'vscode';
 import { installHooks, removeHooks } from './installHooks';
-import { startEventServer, type EventServer, type HookEvent } from './server';
+import { startEventServer, type EventServer } from './server';
+import type { HookEvent } from './state/types';
 
 let eventServer: EventServer | undefined;
 let output: vscode.OutputChannel | undefined;
