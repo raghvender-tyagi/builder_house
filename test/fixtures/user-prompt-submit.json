@@ -1,0 +1,9 @@
+{
+  "session_id": "sess-001",
+  "transcript_path": "C:\\Users\\developer\\.claude\\projects\\sample-project\\sess-001.jsonl",
+  "cwd": "C:\\workspace\\sample-project",
+  "prompt_id": "prompt-001",
+  "permission_mode": "default",
+  "hook_event_name": "UserPromptSubmit",
+  "prompt": "[redacted prompt]"
+}

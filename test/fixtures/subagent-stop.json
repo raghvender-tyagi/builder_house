@@ -1,0 +1,37 @@
+{
+  "session_id": "sess-001",
+  "transcript_path": "C:\\Users\\developer\\.claude\\projects\\sample-project\\sess-001.jsonl",
+  "cwd": "C:\\workspace\\sample-project",
+  "prompt_id": "prompt-001",
+  "permission_mode": "default",
+  "agent_id": "agent-001",
+  "agent_type": "Explore",
+  "effort": {
+    "level": "medium"
+  },
+  "model": "claude-sonnet-5-5",
+  "context_window": {
+    "context_window_size": 1000000
+  },
+  "hook_event_name": "SubagentStop",
+  "stop_hook_active": false,
+  "agent_transcript_path": "C:\\Users\\developer\\.claude\\projects\\sample-project\\sess-001\\subagents\\agent-agent-001.jsonl",
+  "last_assistant_message": "[redacted assistant message]",
+  "background_tasks": [
+    {
+      "id": "agent-001",
+      "type": "subagent",
+      "status": "running",
+      "description": "Inspect math.js file",
+      "agent_type": "Explore"
+    },
+    {
+      "id": "agent-002",
+      "type": "subagent",
+      "status": "running",
+      "description": "Inspect math.test.js file",
+      "agent_type": "Explore"
+    }
+  ],
+  "session_crons": []
+}

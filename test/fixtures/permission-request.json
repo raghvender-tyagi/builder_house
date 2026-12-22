@@ -1,0 +1,33 @@
+{
+  "session_id": "sess-001",
+  "transcript_path": "C:\\Users\\developer\\.claude\\projects\\sample-project\\sess-001.jsonl",
+  "cwd": "C:\\workspace\\sample-project",
+  "prompt_id": "prompt-003",
+  "permission_mode": "default",
+  "effort": {
+    "level": "medium"
+  },
+  "model": "claude-sonnet-5-5",
+  "context_window": {
+    "context_window_size": 1000000
+  },
+  "hook_event_name": "PermissionRequest",
+  "tool_name": "PowerShell",
+  "tool_input": {
+    "command": "Set-Content temp-check.txt \"ok\""
+  },
+  "permission_suggestions": [
+    {
+      "type": "addDirectories",
+      "directories": [
+        "C:\\workspace\\sample-project"
+      ],
+      "destination": "session"
+    },
+    {
+      "type": "setMode",
+      "mode": "acceptEdits",
+      "destination": "session"
+    }
+  ]
+}

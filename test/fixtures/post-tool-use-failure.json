@@ -1,0 +1,23 @@
+{
+  "session_id": "sess-001",
+  "transcript_path": "C:\\Users\\developer\\.claude\\projects\\sample-project\\sess-001.jsonl",
+  "cwd": "C:\\workspace\\sample-project",
+  "prompt_id": "prompt-003",
+  "permission_mode": "default",
+  "effort": {
+    "level": "medium"
+  },
+  "model": "claude-sonnet-5-5",
+  "context_window": {
+    "context_window_size": 1000000
+  },
+  "hook_event_name": "PostToolUseFailure",
+  "tool_name": "PowerShell",
+  "tool_input": {
+    "command": "node -e \"process.exit(1)\""
+  },
+  "tool_use_id": "toolu_01EcPtMw4PTjHT7DFBcqDrcx",
+  "error": "Exit code 1",
+  "is_interrupt": false,
+  "duration_ms": 2216
+}

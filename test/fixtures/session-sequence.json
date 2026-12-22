@@ -1,0 +1,963 @@
+[
+  {
+    "session_id": "sess-001",
+    "transcript_path": "C:\\Users\\developer\\.claude\\projects\\sample-project\\sess-001.jsonl",
+    "cwd": "C:\\workspace\\sample-project",
+    "hook_event_name": "SessionStart",
+    "source": "startup"
+  },
+  {
+    "session_id": "sess-001",
+    "transcript_path": "C:\\Users\\developer\\.claude\\projects\\sample-project\\sess-001.jsonl",
+    "cwd": "C:\\workspace\\sample-project",
+    "prompt_id": "prompt-001",
+    "permission_mode": "default",
+    "hook_event_name": "UserPromptSubmit",
+    "prompt": "[redacted prompt]"
+  },
+  {
+    "session_id": "sess-001",
+    "transcript_path": "C:\\Users\\developer\\.claude\\projects\\sample-project\\sess-001.jsonl",
+    "cwd": "C:\\workspace\\sample-project",
+    "prompt_id": "prompt-001",
+    "permission_mode": "default",
+    "effort": {
+      "level": "medium"
+    },
+    "model": "claude-sonnet-5-5",
+    "context_window": {
+      "context_window_size": 1000000
+    },
+    "hook_event_name": "PreToolUse",
+    "tool_name": "ToolSearch",
+    "tool_input": {
+      "query": "select:TaskCreate,TaskUpdate",
+      "max_results": 5
+    },
+    "tool_use_id": "toolu_01HsMPp4VyFq355AAS3MGhUC"
+  },
+  {
+    "session_id": "sess-001",
+    "transcript_path": "C:\\Users\\developer\\.claude\\projects\\sample-project\\sess-001.jsonl",
+    "cwd": "C:\\workspace\\sample-project",
+    "prompt_id": "prompt-001",
+    "permission_mode": "default",
+    "effort": {
+      "level": "medium"
+    },
+    "model": "claude-sonnet-5-5",
+    "context_window": {
+      "context_window_size": 1000000
+    },
+    "hook_event_name": "PostToolUse",
+    "tool_name": "ToolSearch",
+    "tool_input": {
+      "query": "select:TaskCreate,TaskUpdate",
+      "max_results": 5
+    },
+    "tool_response": {
+      "matches": [
+        "TaskCreate",
+        "TaskUpdate"
+      ],
+      "query": "select:TaskCreate,TaskUpdate",
+      "total_deferred_tools": 160
+    },
+    "tool_use_id": "toolu_01HsMPp4VyFq355AAS3MGhUC",
+    "duration_ms": 5
+  },
+  {
+    "session_id": "sess-001",
+    "transcript_path": "C:\\Users\\developer\\.claude\\projects\\sample-project\\sess-001.jsonl",
+    "cwd": "C:\\workspace\\sample-project",
+    "prompt_id": "prompt-001",
+    "permission_mode": "default",
+    "effort": {
+      "level": "medium"
+    },
+    "model": "claude-sonnet-5-5",
+    "context_window": {
+      "context_window_size": 1000000
+    },
+    "hook_event_name": "PreToolUse",
+    "tool_name": "TaskCreate",
+    "tool_input": {
+      "subject": "Inspect math files",
+      "description": "Inspect math.js and math.test.js"
+    },
+    "tool_use_id": "toolu_019V9PXXaRPVGNKeEixoMrGe"
+  },
+  {
+    "session_id": "sess-001",
+    "transcript_path": "C:\\Users\\developer\\.claude\\projects\\sample-project\\sess-001.jsonl",
+    "cwd": "C:\\workspace\\sample-project",
+    "prompt_id": "prompt-001",
+    "hook_event_name": "TaskCreated",
+    "task_id": "1",
+    "task_subject": "Inspect math files",
+    "task_description": "Inspect math.js and math.test.js"
+  },
+  {
+    "session_id": "sess-001",
+    "transcript_path": "C:\\Users\\developer\\.claude\\projects\\sample-project\\sess-001.jsonl",
+    "cwd": "C:\\workspace\\sample-project",
+    "prompt_id": "prompt-001",
+    "permission_mode": "default",
+    "effort": {
+      "level": "medium"
+    },
+    "model": "claude-sonnet-5-5",
+    "context_window": {
+      "context_window_size": 1000000
+    },
+    "hook_event_name": "PostToolUse",
+    "tool_name": "TaskCreate",
+    "tool_input": {
+      "subject": "Inspect math files",
+      "description": "Inspect math.js and math.test.js"
+    },
+    "tool_response": {
+      "task": {
+        "id": "1",
+        "subject": "Inspect math files",
+        "description": "Inspect math.js and math.test.js"
+      }
+    },
+    "tool_use_id": "toolu_019V9PXXaRPVGNKeEixoMrGe",
+    "duration_ms": 384
+  },
+  {
+    "session_id": "sess-001",
+    "transcript_path": "C:\\Users\\developer\\.claude\\projects\\sample-project\\sess-001.jsonl",
+    "cwd": "C:\\workspace\\sample-project",
+    "prompt_id": "prompt-001",
+    "permission_mode": "default",
+    "effort": {
+      "level": "medium"
+    },
+    "model": "claude-sonnet-5-5",
+    "context_window": {
+      "context_window_size": 1000000
+    },
+    "hook_event_name": "PreToolUse",
+    "tool_name": "TaskCreate",
+    "tool_input": {
+      "subject": "Add subtract and test",
+      "description": "Add subtract to math.js and run tests"
+    },
+    "tool_use_id": "toolu_018SfTGavEeJu3MhZ7o1YgkH"
+  },
+  {
+    "session_id": "sess-001",
+    "transcript_path": "C:\\Users\\developer\\.claude\\projects\\sample-project\\sess-001.jsonl",
+    "cwd": "C:\\workspace\\sample-project",
+    "prompt_id": "prompt-001",
+    "hook_event_name": "TaskCreated",
+    "task_id": "2",
+    "task_subject": "Add subtract and test",
+    "task_description": "Add subtract to math.js and run tests"
+  },
+  {
+    "session_id": "sess-001",
+    "transcript_path": "C:\\Users\\developer\\.claude\\projects\\sample-project\\sess-001.jsonl",
+    "cwd": "C:\\workspace\\sample-project",
+    "prompt_id": "prompt-001",
+    "permission_mode": "default",
+    "effort": {
+      "level": "medium"
+    },
+    "model": "claude-sonnet-5-5",
+    "context_window": {
+      "context_window_size": 1000000
+    },
+    "hook_event_name": "PostToolUse",
+    "tool_name": "TaskCreate",
+    "tool_input": {
+      "subject": "Add subtract and test",
+      "description": "Add subtract to math.js and run tests"
+    },
+    "tool_response": {
+      "task": {
+        "id": "2",
+        "subject": "Add subtract and test",
+        "description": "Add subtract to math.js and run tests"
+      }
+    },
+    "tool_use_id": "toolu_018SfTGavEeJu3MhZ7o1YgkH",
+    "duration_ms": 341
+  },
+  {
+    "session_id": "sess-001",
+    "transcript_path": "C:\\Users\\developer\\.claude\\projects\\sample-project\\sess-001.jsonl",
+    "cwd": "C:\\workspace\\sample-project",
+    "prompt_id": "prompt-001",
+    "permission_mode": "default",
+    "effort": {
+      "level": "medium"
+    },
+    "model": "claude-sonnet-5-5",
+    "context_window": {
+      "context_window_size": 1000000
+    },
+    "hook_event_name": "PreToolUse",
+    "tool_name": "Agent",
+    "tool_input": {
+      "description": "Inspect math.js file",
+      "prompt": "[redacted prompt]",
+      "subagent_type": "Explore"
+    },
+    "tool_use_id": "toolu_01453okDCHXK88whpanU8wqG"
+  },
+  {
+    "session_id": "sess-001",
+    "transcript_path": "C:\\Users\\developer\\.claude\\projects\\sample-project\\sess-001.jsonl",
+    "cwd": "C:\\workspace\\sample-project",
+    "prompt_id": "prompt-001",
+    "permission_mode": "default",
+    "effort": {
+      "level": "medium"
+    },
+    "model": "claude-sonnet-5-5",
+    "context_window": {
+      "context_window_size": 1000000
+    },
+    "hook_event_name": "PostToolUse",
+    "tool_name": "Agent",
+    "tool_input": {
+      "description": "Inspect math.js file",
+      "prompt": "[redacted prompt]",
+      "subagent_type": "Explore"
+    },
+    "tool_response": {
+      "isAsync": true,
+      "status": "async_launched",
+      "agentId": "agent-001",
+      "description": "Inspect math.js file",
+      "resolvedModel": "claude-sonnet-5-5",
+      "prompt": "[redacted prompt]",
+      "outputFile": "C:\\Users\\developer\\AppData\\Local\\Temp\\claude\\sample\\sess-001\\tasks\\agent-001.output",
+      "canReadOutputFile": true,
+      "canContinueAgent": true
+    },
+    "tool_use_id": "toolu_01453okDCHXK88whpanU8wqG",
+    "duration_ms": 40
+  },
+  {
+    "session_id": "sess-001",
+    "transcript_path": "C:\\Users\\developer\\.claude\\projects\\sample-project\\sess-001.jsonl",
+    "cwd": "C:\\workspace\\sample-project",
+    "prompt_id": "prompt-001",
+    "agent_id": "agent-001",
+    "agent_type": "Explore",
+    "hook_event_name": "SubagentStart"
+  },
+  {
+    "session_id": "sess-001",
+    "transcript_path": "C:\\Users\\developer\\.claude\\projects\\sample-project\\sess-001.jsonl",
+    "cwd": "C:\\workspace\\sample-project",
+    "prompt_id": "prompt-001",
+    "permission_mode": "default",
+    "effort": {
+      "level": "medium"
+    },
+    "model": "claude-sonnet-5-5",
+    "context_window": {
+      "context_window_size": 1000000
+    },
+    "hook_event_name": "PreToolUse",
+    "tool_name": "Agent",
+    "tool_input": {
+      "description": "Inspect math.test.js file",
+      "prompt": "[redacted prompt]",
+      "subagent_type": "Explore"
+    },
+    "tool_use_id": "toolu_016Vy9EcVLAx3qvKaio5MiTH"
+  },
+  {
+    "session_id": "sess-001",
+    "transcript_path": "C:\\Users\\developer\\.claude\\projects\\sample-project\\sess-001.jsonl",
+    "cwd": "C:\\workspace\\sample-project",
+    "prompt_id": "prompt-001",
+    "agent_id": "agent-002",
+    "agent_type": "Explore",
+    "hook_event_name": "SubagentStart"
+  },
+  {
+    "session_id": "sess-001",
+    "transcript_path": "C:\\Users\\developer\\.claude\\projects\\sample-project\\sess-001.jsonl",
+    "cwd": "C:\\workspace\\sample-project",
+    "prompt_id": "prompt-001",
+    "permission_mode": "default",
+    "effort": {
+      "level": "medium"
+    },
+    "model": "claude-sonnet-5-5",
+    "context_window": {
+      "context_window_size": 1000000
+    },
+    "hook_event_name": "PostToolUse",
+    "tool_name": "Agent",
+    "tool_input": {
+      "description": "Inspect math.test.js file",
+      "prompt": "[redacted prompt]",
+      "subagent_type": "Explore"
+    },
+    "tool_response": {
+      "isAsync": true,
+      "status": "async_launched",
+      "agentId": "agent-002",
+      "description": "Inspect math.test.js file",
+      "resolvedModel": "claude-sonnet-5-5",
+      "prompt": "[redacted prompt]",
+      "outputFile": "C:\\Users\\developer\\AppData\\Local\\Temp\\claude\\sample\\sess-001\\tasks\\agent-002.output",
+      "canReadOutputFile": true,
+      "canContinueAgent": true
+    },
+    "tool_use_id": "toolu_016Vy9EcVLAx3qvKaio5MiTH",
+    "duration_ms": 42
+  },
+  {
+    "session_id": "sess-001",
+    "transcript_path": "C:\\Users\\developer\\.claude\\projects\\sample-project\\sess-001.jsonl",
+    "cwd": "C:\\workspace\\sample-project",
+    "prompt_id": "prompt-001",
+    "permission_mode": "default",
+    "agent_id": "agent-001",
+    "agent_type": "Explore",
+    "effort": {
+      "level": "medium"
+    },
+    "model": "claude-sonnet-5-5",
+    "context_window": {
+      "context_window_size": 1000000
+    },
+    "hook_event_name": "PreToolUse",
+    "tool_name": "Read",
+    "tool_input": {
+      "file_path": "C:\\workspace\\sample-project\\math.js"
+    },
+    "tool_use_id": "toolu_01MZWoymbQG1ZCKYc1GWTebf"
+  },
+  {
+    "session_id": "sess-001",
+    "transcript_path": "C:\\Users\\developer\\.claude\\projects\\sample-project\\sess-001.jsonl",
+    "cwd": "C:\\workspace\\sample-project",
+    "prompt_id": "prompt-001",
+    "permission_mode": "default",
+    "effort": {
+      "level": "medium"
+    },
+    "model": "claude-sonnet-5-5",
+    "context_window": {
+      "context_window_size": 1000000
+    },
+    "hook_event_name": "Stop",
+    "stop_hook_active": false,
+    "last_assistant_message": "[redacted assistant message]",
+    "background_tasks": [
+      {
+        "id": "agent-001",
+        "type": "subagent",
+        "status": "running",
+        "description": "Inspect math.js file",
+        "agent_type": "Explore"
+      },
+      {
+        "id": "agent-002",
+        "type": "subagent",
+        "status": "running",
+        "description": "Inspect math.test.js file",
+        "agent_type": "Explore"
+      }
+    ],
+    "session_crons": []
+  },
+  {
+    "session_id": "sess-001",
+    "transcript_path": "C:\\Users\\developer\\.claude\\projects\\sample-project\\sess-001.jsonl",
+    "cwd": "C:\\workspace\\sample-project",
+    "prompt_id": "prompt-001",
+    "permission_mode": "default",
+    "agent_id": "agent-001",
+    "agent_type": "Explore",
+    "effort": {
+      "level": "medium"
+    },
+    "model": "claude-sonnet-5-5",
+    "context_window": {
+      "context_window_size": 1000000
+    },
+    "hook_event_name": "PostToolUse",
+    "tool_name": "Read",
+    "tool_input": {
+      "file_path": "C:\\workspace\\sample-project\\math.js"
+    },
+    "tool_response": {
+      "type": "text",
+      "file": {
+        "filePath": "C:\\workspace\\sample-project\\math.js",
+        "content": "[redacted file content]"
+      }
+    },
+    "tool_use_id": "toolu_01MZWoymbQG1ZCKYc1GWTebf",
+    "duration_ms": 77
+  },
+  {
+    "session_id": "sess-001",
+    "transcript_path": "C:\\Users\\developer\\.claude\\projects\\sample-project\\sess-001.jsonl",
+    "cwd": "C:\\workspace\\sample-project",
+    "prompt_id": "prompt-001",
+    "permission_mode": "default",
+    "agent_id": "agent-002",
+    "agent_type": "Explore",
+    "effort": {
+      "level": "medium"
+    },
+    "model": "claude-sonnet-5-5",
+    "context_window": {
+      "context_window_size": 1000000
+    },
+    "hook_event_name": "PreToolUse",
+    "tool_name": "Read",
+    "tool_input": {
+      "file_path": "C:\\workspace\\sample-project\\math.test.js"
+    },
+    "tool_use_id": "toolu_01Bs8K52m2rTr7jKGSfMuvrV"
+  },
+  {
+    "session_id": "sess-001",
+    "transcript_path": "C:\\Users\\developer\\.claude\\projects\\sample-project\\sess-001.jsonl",
+    "cwd": "C:\\workspace\\sample-project",
+    "prompt_id": "prompt-001",
+    "permission_mode": "default",
+    "agent_id": "agent-002",
+    "agent_type": "Explore",
+    "effort": {
+      "level": "medium"
+    },
+    "model": "claude-sonnet-5-5",
+    "context_window": {
+      "context_window_size": 1000000
+    },
+    "hook_event_name": "PostToolUse",
+    "tool_name": "Read",
+    "tool_input": {
+      "file_path": "C:\\workspace\\sample-project\\math.test.js"
+    },
+    "tool_response": {
+      "type": "text",
+      "file": {
+        "filePath": "C:\\workspace\\sample-project\\math.test.js",
+        "content": "[redacted file content]"
+      }
+    },
+    "tool_use_id": "toolu_01Bs8K52m2rTr7jKGSfMuvrV",
+    "duration_ms": 15
+  },
+  {
+    "session_id": "sess-001",
+    "transcript_path": "C:\\Users\\developer\\.claude\\projects\\sample-project\\sess-001.jsonl",
+    "cwd": "C:\\workspace\\sample-project",
+    "prompt_id": "prompt-001",
+    "permission_mode": "default",
+    "agent_id": "agent-001",
+    "agent_type": "Explore",
+    "effort": {
+      "level": "medium"
+    },
+    "model": "claude-sonnet-5-5",
+    "context_window": {
+      "context_window_size": 1000000
+    },
+    "hook_event_name": "SubagentStop",
+    "stop_hook_active": false,
+    "agent_transcript_path": "C:\\Users\\developer\\.claude\\projects\\sample-project\\sess-001\\subagents\\agent-agent-001.jsonl",
+    "last_assistant_message": "[redacted assistant message]",
+    "background_tasks": [
+      {
+        "id": "agent-001",
+        "type": "subagent",
+        "status": "running",
+        "description": "Inspect math.js file",
+        "agent_type": "Explore"
+      },
+      {
+        "id": "agent-002",
+        "type": "subagent",
+        "status": "running",
+        "description": "Inspect math.test.js file",
+        "agent_type": "Explore"
+      }
+    ],
+    "session_crons": []
+  },
+  {
+    "session_id": "sess-001",
+    "transcript_path": "C:\\Users\\developer\\.claude\\projects\\sample-project\\sess-001.jsonl",
+    "cwd": "C:\\workspace\\sample-project",
+    "prompt_id": "prompt-002",
+    "permission_mode": "default",
+    "hook_event_name": "UserPromptSubmit",
+    "prompt": "[redacted prompt]"
+  },
+  {
+    "session_id": "sess-001",
+    "transcript_path": "C:\\Users\\developer\\.claude\\projects\\sample-project\\sess-001.jsonl",
+    "cwd": "C:\\workspace\\sample-project",
+    "prompt_id": "prompt-002",
+    "permission_mode": "default",
+    "agent_id": "agent-002",
+    "agent_type": "Explore",
+    "effort": {
+      "level": "medium"
+    },
+    "model": "claude-sonnet-5-5",
+    "context_window": {
+      "context_window_size": 1000000
+    },
+    "hook_event_name": "SubagentStop",
+    "stop_hook_active": false,
+    "agent_transcript_path": "C:\\Users\\developer\\.claude\\projects\\sample-project\\sess-001\\subagents\\agent-agent-002.jsonl",
+    "last_assistant_message": "[redacted assistant message]",
+    "background_tasks": [
+      {
+        "id": "agent-002",
+        "type": "subagent",
+        "status": "running",
+        "description": "Inspect math.test.js file",
+        "agent_type": "Explore"
+      }
+    ],
+    "session_crons": []
+  },
+  {
+    "session_id": "sess-001",
+    "transcript_path": "C:\\Users\\developer\\.claude\\projects\\sample-project\\sess-001.jsonl",
+    "cwd": "C:\\workspace\\sample-project",
+    "prompt_id": "prompt-002",
+    "permission_mode": "default",
+    "effort": {
+      "level": "medium"
+    },
+    "model": "claude-sonnet-5-5",
+    "context_window": {
+      "context_window_size": 1000000
+    },
+    "hook_event_name": "Stop",
+    "stop_hook_active": false,
+    "last_assistant_message": "[redacted assistant message]",
+    "background_tasks": [],
+    "session_crons": []
+  },
+  {
+    "session_id": "sess-001",
+    "transcript_path": "C:\\Users\\developer\\.claude\\projects\\sample-project\\sess-001.jsonl",
+    "cwd": "C:\\workspace\\sample-project",
+    "prompt_id": "prompt-003",
+    "permission_mode": "default",
+    "hook_event_name": "UserPromptSubmit",
+    "prompt": "[redacted prompt]"
+  },
+  {
+    "session_id": "sess-001",
+    "transcript_path": "C:\\Users\\developer\\.claude\\projects\\sample-project\\sess-001.jsonl",
+    "cwd": "C:\\workspace\\sample-project",
+    "prompt_id": "prompt-003",
+    "permission_mode": "default",
+    "effort": {
+      "level": "medium"
+    },
+    "model": "claude-sonnet-5-5",
+    "context_window": {
+      "context_window_size": 1000000
+    },
+    "hook_event_name": "PreToolUse",
+    "tool_name": "TaskUpdate",
+    "tool_input": {
+      "taskId": "1",
+      "status": "completed"
+    },
+    "tool_use_id": "toolu_01PuAGgwefXJjWX6XHJCqtfN"
+  },
+  {
+    "session_id": "sess-001",
+    "transcript_path": "C:\\Users\\developer\\.claude\\projects\\sample-project\\sess-001.jsonl",
+    "cwd": "C:\\workspace\\sample-project",
+    "prompt_id": "prompt-003",
+    "hook_event_name": "TaskCompleted",
+    "task_id": "1",
+    "task_subject": "Inspect math files",
+    "task_description": "Inspect math.js and math.test.js"
+  },
+  {
+    "session_id": "sess-001",
+    "transcript_path": "C:\\Users\\developer\\.claude\\projects\\sample-project\\sess-001.jsonl",
+    "cwd": "C:\\workspace\\sample-project",
+    "prompt_id": "prompt-003",
+    "permission_mode": "default",
+    "effort": {
+      "level": "medium"
+    },
+    "model": "claude-sonnet-5-5",
+    "context_window": {
+      "context_window_size": 1000000
+    },
+    "hook_event_name": "PostToolUse",
+    "tool_name": "TaskUpdate",
+    "tool_input": {
+      "taskId": "1",
+      "status": "completed"
+    },
+    "tool_response": {
+      "success": true,
+      "taskId": "1",
+      "updatedFields": [
+        "status"
+      ],
+      "statusChange": {
+        "from": "pending",
+        "to": "completed"
+      }
+    },
+    "tool_use_id": "toolu_01PuAGgwefXJjWX6XHJCqtfN",
+    "duration_ms": 309
+  },
+  {
+    "session_id": "sess-001",
+    "transcript_path": "C:\\Users\\developer\\.claude\\projects\\sample-project\\sess-001.jsonl",
+    "cwd": "C:\\workspace\\sample-project",
+    "prompt_id": "prompt-003",
+    "permission_mode": "default",
+    "effort": {
+      "level": "medium"
+    },
+    "model": "claude-sonnet-5-5",
+    "context_window": {
+      "context_window_size": 1000000
+    },
+    "hook_event_name": "PreToolUse",
+    "tool_name": "Read",
+    "tool_input": {
+      "file_path": "C:\\workspace\\sample-project\\math.js"
+    },
+    "tool_use_id": "toolu_01Xcbkrvt8mSqa7pacX8nMvX"
+  },
+  {
+    "session_id": "sess-001",
+    "transcript_path": "C:\\Users\\developer\\.claude\\projects\\sample-project\\sess-001.jsonl",
+    "cwd": "C:\\workspace\\sample-project",
+    "prompt_id": "prompt-003",
+    "permission_mode": "default",
+    "effort": {
+      "level": "medium"
+    },
+    "model": "claude-sonnet-5-5",
+    "context_window": {
+      "context_window_size": 1000000
+    },
+    "hook_event_name": "PostToolUse",
+    "tool_name": "Read",
+    "tool_input": {
+      "file_path": "C:\\workspace\\sample-project\\math.js"
+    },
+    "tool_response": {
+      "type": "text",
+      "file": {
+        "filePath": "C:\\workspace\\sample-project\\math.js",
+        "content": "[redacted file content]"
+      }
+    },
+    "tool_use_id": "toolu_01Xcbkrvt8mSqa7pacX8nMvX",
+    "duration_ms": 16
+  },
+  {
+    "session_id": "sess-001",
+    "transcript_path": "C:\\Users\\developer\\.claude\\projects\\sample-project\\sess-001.jsonl",
+    "cwd": "C:\\workspace\\sample-project",
+    "prompt_id": "prompt-003",
+    "permission_mode": "default",
+    "effort": {
+      "level": "medium"
+    },
+    "model": "claude-sonnet-5-5",
+    "context_window": {
+      "context_window_size": 1000000
+    },
+    "hook_event_name": "PreToolUse",
+    "tool_name": "Edit",
+    "tool_input": {
+      "file_path": "C:\\workspace\\sample-project\\math.js",
+      "old_string": "[redacted]",
+      "new_string": "[redacted]",
+      "replace_all": false
+    },
+    "tool_use_id": "toolu_016ivxyGGwgpCVnG9aEVcGuH"
+  },
+  {
+    "session_id": "sess-001",
+    "transcript_path": "C:\\Users\\developer\\.claude\\projects\\sample-project\\sess-001.jsonl",
+    "cwd": "C:\\workspace\\sample-project",
+    "prompt_id": "prompt-003",
+    "permission_mode": "default",
+    "effort": {
+      "level": "medium"
+    },
+    "model": "claude-sonnet-5-5",
+    "context_window": {
+      "context_window_size": 1000000
+    },
+    "hook_event_name": "PostToolUse",
+    "tool_name": "Edit",
+    "tool_input": {
+      "file_path": "C:\\workspace\\sample-project\\math.js",
+      "old_string": "[redacted]",
+      "new_string": "[redacted]",
+      "replace_all": false
+    },
+    "tool_response": {
+      "filePath": "C:\\workspace\\sample-project\\math.js",
+      "oldString": "[redacted]",
+      "newString": "[redacted]",
+      "originalFile": "[redacted]",
+      "structuredPatch": [],
+      "userModified": false,
+      "replaceAll": false
+    },
+    "tool_use_id": "toolu_016ivxyGGwgpCVnG9aEVcGuH",
+    "duration_ms": 54
+  },
+  {
+    "session_id": "sess-001",
+    "transcript_path": "C:\\Users\\developer\\.claude\\projects\\sample-project\\sess-001.jsonl",
+    "cwd": "C:\\workspace\\sample-project",
+    "prompt_id": "prompt-003",
+    "permission_mode": "default",
+    "effort": {
+      "level": "medium"
+    },
+    "model": "claude-sonnet-5-5",
+    "context_window": {
+      "context_window_size": 1000000
+    },
+    "hook_event_name": "PreToolUse",
+    "tool_name": "PowerShell",
+    "tool_input": {
+      "command": "node --test math.test.js"
+    },
+    "tool_use_id": "toolu_01JwirzCBJX2GS9KjJQnzjkC"
+  },
+  {
+    "session_id": "sess-001",
+    "transcript_path": "C:\\Users\\developer\\.claude\\projects\\sample-project\\sess-001.jsonl",
+    "cwd": "C:\\workspace\\sample-project",
+    "prompt_id": "prompt-003",
+    "permission_mode": "default",
+    "effort": {
+      "level": "medium"
+    },
+    "model": "claude-sonnet-5-5",
+    "context_window": {
+      "context_window_size": 1000000
+    },
+    "hook_event_name": "PostToolUse",
+    "tool_name": "PowerShell",
+    "tool_input": {
+      "command": "node --test math.test.js"
+    },
+    "tool_response": {
+      "stdout": "[redacted stdout]",
+      "stderr": "[redacted stderr]",
+      "interrupted": false,
+      "isImage": false
+    },
+    "tool_use_id": "toolu_01JwirzCBJX2GS9KjJQnzjkC",
+    "duration_ms": 3014
+  },
+  {
+    "session_id": "sess-001",
+    "transcript_path": "C:\\Users\\developer\\.claude\\projects\\sample-project\\sess-001.jsonl",
+    "cwd": "C:\\workspace\\sample-project",
+    "prompt_id": "prompt-003",
+    "permission_mode": "default",
+    "effort": {
+      "level": "medium"
+    },
+    "model": "claude-sonnet-5-5",
+    "context_window": {
+      "context_window_size": 1000000
+    },
+    "hook_event_name": "PreToolUse",
+    "tool_name": "PowerShell",
+    "tool_input": {
+      "command": "node -e \"process.exit(1)\""
+    },
+    "tool_use_id": "toolu_01EcPtMw4PTjHT7DFBcqDrcx"
+  },
+  {
+    "session_id": "sess-001",
+    "transcript_path": "C:\\Users\\developer\\.claude\\projects\\sample-project\\sess-001.jsonl",
+    "cwd": "C:\\workspace\\sample-project",
+    "prompt_id": "prompt-003",
+    "permission_mode": "default",
+    "effort": {
+      "level": "medium"
+    },
+    "model": "claude-sonnet-5-5",
+    "context_window": {
+      "context_window_size": 1000000
+    },
+    "hook_event_name": "PostToolUseFailure",
+    "tool_name": "PowerShell",
+    "tool_input": {
+      "command": "node -e \"process.exit(1)\""
+    },
+    "tool_use_id": "toolu_01EcPtMw4PTjHT7DFBcqDrcx",
+    "error": "Exit code 1",
+    "is_interrupt": false,
+    "duration_ms": 2216
+  },
+  {
+    "session_id": "sess-001",
+    "transcript_path": "C:\\Users\\developer\\.claude\\projects\\sample-project\\sess-001.jsonl",
+    "cwd": "C:\\workspace\\sample-project",
+    "prompt_id": "prompt-003",
+    "permission_mode": "default",
+    "effort": {
+      "level": "medium"
+    },
+    "model": "claude-sonnet-5-5",
+    "context_window": {
+      "context_window_size": 1000000
+    },
+    "hook_event_name": "PreToolUse",
+    "tool_name": "PowerShell",
+    "tool_input": {
+      "command": "Set-Content temp-check.txt \"ok\""
+    },
+    "tool_use_id": "toolu_015bKswXXAozrwwdHreqpHKE"
+  },
+  {
+    "session_id": "sess-001",
+    "transcript_path": "C:\\Users\\developer\\.claude\\projects\\sample-project\\sess-001.jsonl",
+    "cwd": "C:\\workspace\\sample-project",
+    "prompt_id": "prompt-003",
+    "permission_mode": "default",
+    "effort": {
+      "level": "medium"
+    },
+    "model": "claude-sonnet-5-5",
+    "context_window": {
+      "context_window_size": 1000000
+    },
+    "hook_event_name": "PermissionRequest",
+    "tool_name": "PowerShell",
+    "tool_input": {
+      "command": "Set-Content temp-check.txt \"ok\""
+    },
+    "permission_suggestions": [
+      {
+        "type": "addDirectories",
+        "directories": [
+          "C:\\workspace\\sample-project"
+        ],
+        "destination": "session"
+      },
+      {
+        "type": "setMode",
+        "mode": "acceptEdits",
+        "destination": "session"
+      }
+    ]
+  },
+  {
+    "session_id": "sess-001",
+    "transcript_path": "C:\\Users\\developer\\.claude\\projects\\sample-project\\sess-001.jsonl",
+    "cwd": "C:\\workspace\\sample-project",
+    "prompt_id": "prompt-003",
+    "permission_mode": "default",
+    "effort": {
+      "level": "medium"
+    },
+    "model": "claude-sonnet-5-5",
+    "context_window": {
+      "context_window_size": 1000000
+    },
+    "hook_event_name": "PreToolUse",
+    "tool_name": "TaskUpdate",
+    "tool_input": {
+      "taskId": "2",
+      "status": "completed"
+    },
+    "tool_use_id": "toolu_01XHNXhc2zqk3NHBGmaG4wbg"
+  },
+  {
+    "session_id": "sess-001",
+    "transcript_path": "C:\\Users\\developer\\.claude\\projects\\sample-project\\sess-001.jsonl",
+    "cwd": "C:\\workspace\\sample-project",
+    "prompt_id": "prompt-003",
+    "hook_event_name": "TaskCompleted",
+    "task_id": "2",
+    "task_subject": "Add subtract and test",
+    "task_description": "Add subtract to math.js and run tests"
+  },
+  {
+    "session_id": "sess-001",
+    "transcript_path": "C:\\Users\\developer\\.claude\\projects\\sample-project\\sess-001.jsonl",
+    "cwd": "C:\\workspace\\sample-project",
+    "prompt_id": "prompt-003",
+    "permission_mode": "default",
+    "effort": {
+      "level": "medium"
+    },
+    "model": "claude-sonnet-5-5",
+    "context_window": {
+      "context_window_size": 1000000
+    },
+    "hook_event_name": "PostToolUse",
+    "tool_name": "TaskUpdate",
+    "tool_input": {
+      "taskId": "2",
+      "status": "completed"
+    },
+    "tool_response": {
+      "success": true,
+      "taskId": "2",
+      "updatedFields": [
+        "status"
+      ],
+      "statusChange": {
+        "from": "pending",
+        "to": "completed"
+      }
+    },
+    "tool_use_id": "toolu_01XHNXhc2zqk3NHBGmaG4wbg",
+    "duration_ms": 696
+  },
+  {
+    "session_id": "sess-001",
+    "transcript_path": "C:\\Users\\developer\\.claude\\projects\\sample-project\\sess-001.jsonl",
+    "cwd": "C:\\workspace\\sample-project",
+    "prompt_id": "prompt-003",
+    "permission_mode": "default",
+    "effort": {
+      "level": "medium"
+    },
+    "model": "claude-sonnet-5-5",
+    "context_window": {
+      "context_window_size": 1000000
+    },
+    "hook_event_name": "Stop",
+    "stop_hook_active": false,
+    "last_assistant_message": "[redacted assistant message]",
+    "background_tasks": [],
+    "session_crons": []
+  },
+  {
+    "session_id": "sess-001",
+    "transcript_path": "C:\\Users\\developer\\.claude\\projects\\sample-project\\sess-001.jsonl",
+    "cwd": "C:\\workspace\\sample-project",
+    "prompt_id": "prompt-003",
+    "hook_event_name": "SessionEnd",
+    "reason": "other"
+  }
+]

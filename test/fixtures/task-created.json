@@ -1,0 +1,10 @@
+{
+  "session_id": "sess-001",
+  "transcript_path": "C:\\Users\\developer\\.claude\\projects\\sample-project\\sess-001.jsonl",
+  "cwd": "C:\\workspace\\sample-project",
+  "prompt_id": "prompt-001",
+  "hook_event_name": "TaskCreated",
+  "task_id": "1",
+  "task_subject": "Inspect math files",
+  "task_description": "Inspect math.js and math.test.js"
+}
